@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belmiro Planejados | Móveis planejados em São Paulo</title>
+<link rel="icon" href="fotos/icone-belmiro.png">
+<link rel="canonical" href="https://belmiroplanejados.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Belmiro Planejados | Móveis sob medida em São Paulo">
+<meta property="og:description" content="Cozinhas, dormitórios, salas e a casa completa. Projeto 3D, fabricação própria e instalação. Peça seu orçamento.">
+<meta property="og:url" content="https://belmiroplanejados.com.br/">
+<meta property="og:image" content="https://belmiroplanejados.com.br/fotos/og-belmiro.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#071330">
+<link rel="preload" as="image" href="fotos/cozinha-hd-800.webp" media="(max-width:900px)">
+<link rel="preload" as="image" href="fotos/cozinha-hd.webp" media="(min-width:901px)">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Belmiro Planejados","description":"Marcenaria de móveis planejados sob medida em São Paulo: cozinhas, dormitórios, quartos infantis, salas, banheiros e a casa completa, com projeto 3D, fabricação própria e instalação.","url":"https://belmiroplanejados.com.br/","image":"https://belmiroplanejados.com.br/fotos/og-belmiro.jpg","logo":"https://belmiroplanejados.com.br/fotos/icone-belmiro.png","telephone":"+55-11-97075-2091","address":{"@type":"PostalAddress","streetAddress":"Av. Morais Costa, 271","addressLocality":"São Paulo","addressRegion":"SP","postalCode":"03253-000","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"12:00"}],"areaServed":"São Paulo","sameAs":["https://www.instagram.com/belmiroplanejados.oficial/"]}</script>
+<meta name="description" content="Belmiro Planejados: móveis sob medida em São Paulo. Cozinhas, salas, dormitórios, quartos infantis, banheiros e a casa completa com acabamento personalizado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Belmiro Planejados: azul-marinho #071330 e dourado do logo; Cinzel + Jost; editorial (ref. Elicyon) */
+:root{color-scheme:dark;--bg:#071330;--bg2:#0b1b40;--deep:#030a1c;--ink:#f3ead6;--soft:rgba(243,234,214,.7);--rule:rgba(217,169,63,.28);--blue:#030a1c;--terra:#0b1b40;--gold:#d9a93f;--gold2:#f5c451;--goldg:linear-gradient(100deg,#a8641a 0%,#f5c451 38%,#ffe08a 52%,#d9a93f 70%,#a8641a 100%);--ez:cubic-bezier(.77,0,.175,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Jost",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.disp{font-family:"Cinzel",Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:1.02;margin:0;text-wrap:balance}
+.lbl{font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.ul{display:inline-block;text-decoration:none;font-size:14px;letter-spacing:.15em;text-transform:uppercase;padding-bottom:4px;background:linear-gradient(currentColor,currentColor) left bottom/100% 1px no-repeat;transition:background-size .3s}
+.ul:hover{background-position:right bottom;background-size:0 1px}
+.ul:focus-visible,.btn:focus-visible,.navl a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.band{padding:clamp(56px,9vw,140px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(4vw,16px);color:#fff;transition:background .4s,color .4s}
+header.solid{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--rule)}
+.mark{font-family:"Cinzel",serif;font-size:24px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
+.navl{display:flex;gap:28px;align-items:center}
+.navl a{font-size:13px;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;padding:12px 0}
+.navl .btn{border:1px solid currentColor;padding:11px 18px}
+.navl .btn:hover{background:currentColor}.navl .btn:hover span{filter:invert(1);mix-blend-mode:difference}
+@media(max-width:760px){.navl a:not(.btn){display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;color:#fff}
+.hero .ph{position:absolute;inset:0;animation:reveal 1.6s var(--ez) both}
+.hero .ph svg,.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,.08) 40%,rgba(0,0,0,.45))}
+.hero .t{position:absolute;inset:0;z-index:2;display:grid;grid-template-rows:1fr auto auto 1fr auto;padding:96px max(4vw,16px) 36px}
+.hero h1{font-size:clamp(54px,9vw,150px)}
+.hero h1 span{display:block;overflow:hidden}.hero h1 span i{display:block;font-style:normal;animation:up 1.2s var(--ez) both}
+.hero h1 span:nth-child(2){padding-left:18vw}.hero h1 span:nth-child(3){text-align:right}
+.hero h1 span:nth-child(2) i{animation-delay:.1s}.hero h1 span:nth-child(3) i{animation-delay:.2s}
+.hero .sub{grid-row:5;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.hero .sub p{margin:0;max-width:36ch;font-size:17px}
+@keyframes reveal{from{clip-path:inset(12% 12% 12% 12%);transform:scale(1.2)}to{clip-path:inset(0);transform:scale(1)}}
+@keyframes up{from{transform:translateY(110%)}to{transform:none}}
+
+
+/* intro de seção */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:56px}
+.intro h2{font-size:clamp(34px,4vw,48px)}
+.intro p{margin:0;color:var(--soft);max-width:46ch}
+@media(max-width:768px){.intro{grid-template-columns:1fr}}
+
+/* processo */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.step{padding:28px 24px 8px 0;border-right:1px solid var(--rule);margin-right:24px}
+.step:last-child{border:0;margin:0}
+.step h3{font-size:clamp(24px,2.2vw,28px);margin:8px 0 12px}
+.step p{margin:0;color:var(--soft);font-size:15px}
+.step .lbl{color:var(--gold)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.step:nth-child(2){border:0;margin:0}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.step{border:0;margin:0;border-bottom:1px solid var(--rule);padding-bottom:24px}}
+
+/* portfólio base */
+.gal{background:var(--bg2);color:var(--ink)}
+
+/* botão dourado */
+.cta{display:inline-flex;align-items:center;gap:12px;background:var(--goldg);color:#071330;font-weight:500;text-decoration:none;padding:16px 28px;font-size:14px;letter-spacing:.15em;text-transform:uppercase;transition:background .3s}
+.cta:hover{filter:brightness(1.08)}
+
+/* orçamento */
+.orc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px}
+.orc .side p{color:var(--soft);font-size:16px;margin:0 0 18px}
+.orc .side ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.orc .side li{padding:12px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.fq{border:0;margin:0 0 30px;padding:0}
+.fq legend,.fq>label,.two label{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;padding:0}
+.fq input[type=text],.fq input[type=date],.fq textarea,.fq select{width:100%;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);padding:12px 0;font:inherit;font-size:17px;border-radius:0}
+.fq textarea{min-height:96px;resize:vertical}
+.fq input:focus,.fq textarea:focus,.fq select:focus{outline:none;border-bottom-color:var(--gold)}
+.med{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.med small{display:block;font-size:12px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;border:1px solid var(--rule);padding:10px 16px;font-size:14px;transition:background .3s,color .3s,border-color .3s}
+.chips input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.send{border:0;cursor:pointer;background:var(--ink);color:var(--bg);font:inherit;padding:18px 30px;font-size:14px;letter-spacing:.15em;text-transform:uppercase}
+.send:hover{filter:brightness(1.08)}
+.err{color:#ffab94;font-size:14px;margin-top:12px;min-height:1em}
+.lgpd{font-size:13px;color:var(--soft);margin:6px 0 0}.lgpd a,.aq-note a{color:var(--gold2)}
+@media(max-width:860px){.orc{grid-template-columns:1fr}}
+@media(max-width:520px){.two{grid-template-columns:1fr}.med{gap:12px}}
+
+
+/* história */
+.hist{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:56px;align-items:start}
+.hist .logo{position:sticky;top:96px}
+.hist .logo img{width:100%;max-width:420px;display:block}
+.hist .logo p{font-size:18px;margin:24px 0 0;color:var(--soft);max-width:34ch}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.tl li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.tl .n{font-size:12px;letter-spacing:.16em;color:var(--gold);padding-top:8px}
+.tl h3{font-size:clamp(22px,2.2vw,28px);margin:0 0 8px}
+.tl p{margin:0;color:var(--soft);font-size:16px;max-width:56ch}
+@media(max-width:860px){.hist{grid-template-columns:1fr}.hist .logo{position:static}}
+
+/* contato */
+.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+@media(max-width:1100px){.info{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.info div{border-top:1px solid var(--rule);padding-top:20px}
+.info .lbl{color:var(--soft);display:block;margin-bottom:10px}
+.info p{margin:0 0 14px;font-size:18px}
+@media(max-width:760px){.info{grid-template-columns:1fr}}
+
+/* rodapé */
+footer{background:var(--deep);color:var(--ink);border-top:1px solid var(--rule);padding:56px max(5vw,16px) 24px;overflow:hidden}
+.frow{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.frow nav{display:flex;gap:24px;flex-wrap:wrap}
+.frow a{text-decoration:none;font-size:13px;letter-spacing:.15em;text-transform:uppercase;padding:10px 0}
+.word{font-family:"Cinzel",serif;font-weight:400;background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent;text-transform:uppercase;font-size:clamp(60px,17.5vw,260px);line-height:.85;letter-spacing:.02em;margin:48px 0 20px;white-space:nowrap}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;opacity:.7}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:10px;background:var(--goldg);color:#071330;font-weight:500;text-decoration:none;padding:14px 20px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.wa svg{width:18px;height:18px}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.state p w{opacity:1}}
+
+/* identidade Belmiro: azul-marinho e dourado do logo */
+h2.disp{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{filter:drop-shadow(0 2px 14px rgba(0,0,0,.45))}
+.hero::after{background:linear-gradient(180deg,rgba(3,10,28,.55),rgba(3,10,28,.15) 40%,rgba(3,10,28,.8))}
+header.solid{background:rgba(7,19,48,.94);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--rule)}
+.mark{display:flex;align-items:center;gap:12px;color:var(--gold2)}
+.mark img{height:38px;width:auto}
+.mark span{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.navl .btn{border-color:var(--gold);color:var(--gold2)}
+.navl .btn:hover{background:var(--goldg);color:#071330}.navl .btn:hover span{filter:none;mix-blend-mode:normal}
+.step .lbl,.tl .n,.orc .side li::before{color:var(--gold2)}
+.send{background:var(--goldg)!important;color:#071330!important;font-weight:500}
+.chips input:checked+span{background:var(--goldg);color:#071330;border-color:transparent}
+.fq input::placeholder,.fq textarea::placeholder{color:rgba(243,234,214,.4)}
+.fq select option{background:#071330}
+#historia{background:var(--deep)}
+.hist .logo img{border:1px solid var(--rule)}
+.pager button{border-color:var(--gold)!important;color:var(--gold2)!important;background:transparent}
+.legal{color:var(--soft)}
+.gold-rule{height:1px;background:var(--goldg);opacity:.6}
+.wa{transition:opacity .35s,transform .35s}
+.wa.off{opacity:0;transform:translateY(16px);pointer-events:none}
+footer{padding-bottom:96px!important}
+.navl .btn{white-space:nowrap}
+@media(max-width:480px){.mark span{font-size:18px;letter-spacing:.12em}.navl .btn{padding:10px 12px;font-size:12px}}
+@media(max-width:360px){.mark span{display:none}}
+
+/* topo: letras animadas */
+.hero h1 span i{animation:none!important;transition:transform .9s var(--ez)}
+.hero h1 b{display:inline-block;font-weight:inherit;background:linear-gradient(100deg,#a8641a 0%,#f5c451 30%,#fff2c4 45%,#f5c451 60%,#a8641a 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(105%) rotate(6deg);opacity:0;animation:letter 1.1s var(--ez) forwards,shine 6s linear infinite;animation-delay:var(--d),calc(var(--d) + 1.4s)}
+.hero h1 b.sp{width:.3em}
+@keyframes letter{to{transform:none;opacity:1}}
+@keyframes shine{from{background-position:120% 0}to{background-position:-130% 0}}
+
+/* cursor dourado */
+.cur,.cur-dot{position:fixed;left:0;top:0;z-index:60;pointer-events:none;border-radius:50%;transform:translate(-50%,-50%);opacity:0;transition:opacity .3s}
+.cur-dot{width:6px;height:6px;background:var(--gold2)}
+.cur{width:38px;height:38px;border:1px solid var(--gold2);display:grid;place-items:center;transition:width .35s var(--ez),height .35s var(--ez),background .35s,border-color .35s,opacity .3s}
+.cur em{font-style:normal;font-size:11px;letter-spacing:.18em;color:#071330;opacity:0;transition:opacity .2s}
+.cur.link{width:62px;height:62px;background:rgba(245,196,81,.14)}
+.cur.ver{width:92px;height:92px;background:var(--goldg);border-color:transparent}
+.cur.ver em{opacity:1}
+.has-cur .cur,.has-cur .cur-dot{opacity:1}
+@media(pointer:fine){.has-cur,.has-cur a,.has-cur button,.has-cur label{cursor:none}}
+@media(prefers-reduced-motion:reduce){.hero h1 b{animation:none;transform:none;opacity:1}.cur,.cur-dot{display:none}}
+.two .chips label{display:inline-block;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;margin:0}
+
+/* topo: foto vertical sem esticar */
+@media(min-width:900px){
+ .hero{background:radial-gradient(ellipse at 20% 40%,#0e2250 0%,#071330 55%,#030a1c 100%)}
+ .hero .ph{inset:64px max(4vw,16px) 0 auto!important;width:min(42vw,640px);animation:none!important}
+ .hero .ph img{object-fit:cover;object-position:center 40%;animation:reveal 1.6s var(--ez) both}
+ .hero .ph::after{content:"";position:absolute;inset:0;outline:1px solid rgba(217,169,63,.45);outline-offset:-14px;pointer-events:none}
+ .hero::after{background:linear-gradient(90deg,rgba(3,10,28,.35),rgba(3,10,28,0) 45%)!important}
+ .hero h1{max-width:72vw}
+ .hero h1 span:nth-child(3){text-align:left;padding-left:30vw}
+}
+
+/* avaliações */
+.loja{margin-top:56px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.loja figure{margin:0;border:1px solid var(--rule)}
+.loja img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.loja .lbl{color:var(--gold2)}
+.loja h3{font-size:clamp(26px,3vw,40px);margin:10px 0 14px}
+.loja p{margin:0 0 18px;color:var(--soft);max-width:46ch;font-size:18px}
+@media(max-width:760px){.loja{grid-template-columns:1fr;gap:28px}.loja figure{max-width:460px}}
+.rev{margin-top:56px;padding:32px;border:1px solid var(--rule);display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:center;background:linear-gradient(135deg,rgba(217,169,63,.08),rgba(217,169,63,0))}
+.rev .qr{background:#f3ead6;padding:10px;outline:1px solid var(--gold);outline-offset:6px}
+.rev .qr img{width:180px;height:180px}
+.rev .lbl{color:var(--gold2)}
+.rev h3{font-size:clamp(24px,2.6vw,34px);margin:10px 0 10px}
+.rev p{margin:0 0 18px;color:var(--soft);max-width:52ch}
+.rev small{display:block;margin-top:14px;font-size:13px;color:var(--soft)}
+@media(max-width:640px){.rev{grid-template-columns:1fr;justify-items:start}.rev .qr{display:none}}
+
+/* portfólio */
+.filt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.filt button{background:transparent;color:var(--ink);border:1px solid var(--rule);padding:10px 18px;font:inherit;font-size:13px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
+.filt button sup{font-size:10px;color:var(--gold2);letter-spacing:0}
+.filt button[aria-pressed=true]{background:var(--goldg);color:#071330;border-color:transparent}
+.filt button[aria-pressed=true] sup{color:#071330}
+.pf{columns:3 300px;column-gap:20px}
+.pi{break-inside:avoid;margin:0 0 20px}
+.pi[hidden]{display:none}
+.pi button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;overflow:hidden;outline:1px solid var(--rule);outline-offset:5px}
+.pi img{width:100%;height:auto;transition:transform .9s var(--ez)}
+.pi button:hover img,.pi button:focus-visible img{transform:scale(1.04)}
+.pi figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.pi figcaption span{color:var(--gold2);white-space:nowrap}
+.lb{position:fixed;inset:0;z-index:70;background:rgba(3,10,28,.94);display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;gap:12px;padding:56px 16px 24px}
+.lb[hidden]{display:none}
+.lb figure{margin:0;display:grid;justify-items:center;gap:16px;max-height:100%}
+.lb img{max-width:100%;max-height:72vh;object-fit:contain;outline:1px solid var(--gold);outline-offset:8px}
+.lb figcaption{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:center;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.lb-x,.lb-n{background:transparent;border:1px solid var(--gold);color:var(--gold2);width:52px;height:52px;font-size:22px;cursor:pointer}
+.lb-x{position:absolute;top:14px;right:16px}
+@media(max-width:640px){.lb{grid-template-columns:1fr;padding-top:72px}.lb-n{position:absolute;bottom:18px}.lb-p{left:16px}.lb-nx{right:16px}.lb img{max-height:60vh}}
+
+/* topo: carrossel do portfólio */
+.hero .ph .hs{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.hero .ph .hs.on{opacity:1}
+.hero .ph .hs img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 7s linear}
+.hero .ph .hs.on img{transform:scale(1)}
+.hcap{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 26px 56px;background:linear-gradient(180deg,rgba(3,10,28,.8),rgba(3,10,28,0));font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.hcap b{font-weight:500;color:var(--gold2)}
+.hbar{position:absolute;left:26px;right:26px;top:66px;height:1px;background:rgba(243,234,214,.25);z-index:3}
+.hbar i{display:block;height:100%;width:0;background:var(--goldg)}
+.hbar i.run{animation:hb 5s linear forwards}
+@keyframes hb{to{width:100%}}
+.hnav{display:flex;gap:6px}
+.hnav button{width:34px;height:34px;border:1px solid var(--gold);background:rgba(3,10,28,.4);color:var(--gold2);cursor:pointer;font-size:14px}
+@media(min-width:900px){.hero .ph{width:min(50vw,780px)!important}.hero .sub{flex-direction:column;align-items:flex-start;justify-content:flex-end;max-width:44vw}}
+@media(max-width:899px){.hcap{display:none}.hbar{display:none}.hero::after{background:linear-gradient(180deg,rgba(3,10,28,.55),rgba(3,10,28,.55) 30%,rgba(3,10,28,.35) 60%,rgba(3,10,28,.85))!important}}
+
+
+/* topo: chamadas */
+.hlead{margin:0 0 22px;max-width:40ch;font-size:18px}
+.hcta{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:center}
+.hbadges{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;margin:24px 0 0;padding:0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.hbadges li::before{content:"";display:inline-block;width:6px;height:6px;margin-right:8px;background:var(--goldg);transform:rotate(45deg) translateY(-2px)}
+@media(min-width:900px){.hero .sub{max-width:44vw}}
+@media(max-width:899px){.hbadges{display:none}.hlead{font-size:16px}}
+
+/* assistente de projeto */
+.asst{background:linear-gradient(180deg,var(--deep),var(--bg) 60%);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.asst-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:56px;align-items:start}
+.asst-i .lbl{color:var(--gold2)}
+.asst-i h2{font-size:clamp(34px,4.4vw,64px);margin:12px 0 18px}
+.asst-i p{color:var(--soft);font-size:17px;max-width:42ch;margin:0 0 28px}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:1px solid var(--rule)}
+.flow li{position:relative;padding:10px 0 10px 24px;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.flow li::before{content:"";position:absolute;left:-5px;top:50%;width:9px;height:9px;margin-top:-4px;background:var(--goldg);transform:rotate(45deg)}
+.asst-c{border:1px solid var(--rule);background:rgba(3,10,28,.5);padding:28px;min-height:520px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.qz-h{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.qz-h .lbl{color:var(--gold2);font-size:12px}
+.aq-back{background:none;border:0;color:var(--soft);font:inherit;font-size:13px;cursor:pointer}
+.qz-bar{height:1px;background:var(--rule);margin:14px 0 22px}
+.qz-bar i{display:block;height:100%;width:33%;background:var(--goldg);transition:width .5s var(--ez)}
+.aq-q{font-size:clamp(22px,2.4vw,32px);margin:0 0 22px}
+.aq-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.aq-t{position:relative;display:block;aspect-ratio:4/5;padding:0;border:1px solid var(--rule);background:#0b1b40;overflow:hidden;cursor:pointer;color:var(--ink);font:inherit;text-align:left}
+.aq-t img,.aq-t .sw{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ez)}
+.aq-t::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,28,0) 45%,rgba(3,10,28,.85))}
+.aq-t span{position:absolute;left:14px;right:14px;bottom:12px;z-index:2;font-family:"Cinzel",Georgia,serif;font-size:17px;text-transform:uppercase}
+.aq-t small{display:block;font-family:"Jost",sans-serif;font-size:12px;letter-spacing:.06em;text-transform:none;color:var(--soft);margin-top:2px}
+.aq-t:hover img,.aq-t:hover .sw,.aq-t:focus-visible img{transform:scale(1.06)}
+.aq-t:hover,.aq-t:focus-visible{border-color:var(--gold);outline:none}
+.aq-l{display:grid;gap:12px}
+.aq-l button{display:flex;justify-content:space-between;align-items:center;background:transparent;border:1px solid var(--rule);color:var(--ink);font:inherit;font-size:17px;padding:20px 22px;cursor:pointer;text-align:left}
+.aq-l button:hover,.aq-l button:focus-visible{border-color:var(--gold);color:var(--gold2);outline:none}
+.aq-l small{color:var(--soft);font-size:13px}
+.aq-r h4{font-family:"Cinzel",Georgia,serif;font-weight:400;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);margin:24px 0 12px}
+.aq-sum{font-size:18px;margin:0 0 6px}
+.aq-tips{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.aq-tips li{padding-left:22px;position:relative;color:var(--soft);font-size:15px}
+.aq-tips li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;background:var(--goldg);transform:rotate(45deg)}
+.aq-ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.aq-ph button{padding:0;border:1px solid var(--rule);background:none;cursor:pointer;aspect-ratio:1;overflow:hidden}
+.aq-ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ez)}
+.aq-ph button:hover img{transform:scale(1.06)}
+.aq-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.aq-act .ghost{border:1px solid var(--gold);color:var(--gold2);text-decoration:none;padding:14px 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.aq-act .ghost:hover{background:rgba(217,169,63,.12)}
+.aq-note{font-size:13px;color:var(--soft);margin:14px 0 0}
+@media(max-width:900px){.flow{display:none}.asst-g{grid-template-columns:1fr;gap:32px}.asst-c{padding:20px;min-height:0}.aq-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero h1 b.out{opacity:1;transform:none;animation:letterOut .6s var(--ez) forwards!important;animation-delay:var(--o)!important}
+@keyframes letterOut{to{transform:translateY(-105%) rotate(-6deg);opacity:0}}
+.hero h1 i.sm{font-size:.42em;letter-spacing:.34em;padding-top:.35em}
+/* assistente: formulário curto */
+.aq-f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;align-items:end}
+.aq-f label{display:grid;gap:6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.aq-f input[type=text],.aq-f input:not([type]),.aq-f input[type=date]{background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--rule);padding:10px 0;font:inherit;font-size:16px;letter-spacing:0;text-transform:none;border-radius:0;color-scheme:dark}
+.aq-f input:focus{outline:none;border-bottom-color:var(--gold)}
+.aq-per{display:flex;gap:8px}
+.aq-per label{display:block;cursor:pointer}
+.aq-per input{position:absolute;opacity:0;pointer-events:none}
+.aq-per span{display:inline-block;border:1px solid var(--rule);padding:10px 16px;font-size:13px;letter-spacing:.06em;text-transform:none;color:var(--ink)}
+.aq-per input:checked+span{background:var(--goldg);color:#071330;border-color:transparent}
+.aq-per input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.aq-f .cta{grid-column:1/-1;justify-content:center;border:0;cursor:pointer;font:inherit;font-weight:500;font-size:14px;letter-spacing:.15em;text-transform:uppercase}
+.aq-f .err{grid-column:1/-1;margin:0}
+@media(max-width:560px){.aq-f{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <a class="mark" href="#topo" aria-label="Belmiro Planejados, início"><img src="fotos/icone-belmiro.png" alt=""><span>Belmiro</span></a>
+  <nav class="navl" aria-label="Principal">
+    <a href="#projetos">Portfólio</a>
+    <a href="#processo">Como trabalhamos</a>
+    <a href="#historia">Nossa história</a>
+    <a href="#contato">Contato</a>
+    <a class="btn" id="hdcta" href="#assistente"><span>Pedir orçamento</span></a>
+  </nav>
+</header>
+
+<section class="hero" id="topo">
+  <div class="ph"></div>
+  <div class="t">
+    <span></span>
+    <h1 class="disp"><span><i>Móveis</i></span><span><i>sob</i></span><span><i>medida</i></span></h1>
+    <span></span><span></span>
+    <div class="sub">
+      <p class="hlead">Marcenaria em São Paulo. Projeto em 3D, fabricação própria e instalação, do jeito que você imaginou.</p>
+      <div class="hcta"><a class="cta" href="#assistente">Pedir orçamento →</a><a class="ul" href="#projetos">Ver portfólio</a></div>
+      <ul class="hbadges"><li>Projeto 3D</li><li>Fabricação própria</li><li>Instalação</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band gal" id="projetos">
+  <div class="wrap">
+    <div class="intro">
+      <h2 class="disp">Portfólio</h2>
+      <p>Trabalhos entregues pela Belmiro Planejados em São Paulo. Escolha um ambiente e clique na foto para ver em detalhe.</p>
+    </div>
+    <div class="filt" id="filt" role="group" aria-label="Filtrar por ambiente"></div>
+    <div class="pf" id="pf"></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto do portfólio" hidden>
+  <button type="button" class="lb-x" id="lbX" aria-label="Fechar">×</button>
+  <button type="button" class="lb-n lb-p" id="lbP" aria-label="Foto anterior">←</button>
+  <figure><img id="lbI" alt=""><figcaption><span id="lbT"></span><a class="cta" href="#orcamento" id="lbC">Pedir orçamento →</a></figcaption></figure>
+  <button type="button" class="lb-n lb-nx" id="lbN" aria-label="Próxima foto">→</button>
+</div>
+
+<section class="band asst" id="assistente">
+  <div class="wrap">
+    <div class="asst-g">
+      <div class="asst-i">
+        <span class="lbl">Assistente de projeto</span>
+        <h2 class="disp">Seu projeto começa aqui</h2>
+        <p>Responda 3 perguntas rápidas. Você recebe sugestões para o seu estilo, vê projetos parecidos que o Belmiro já entregou e já pede o seu orçamento.</p>
+      </div>
+      <div class="asst-c" aria-live="polite">
+        <div class="qz-h"><span class="lbl" id="aqL">Pergunta 1 de 3</span><button type="button" class="aq-back" id="aqB" hidden>← voltar</button></div>
+        <div class="qz-bar"><i id="aqBar"></i></div>
+        <h3 class="disp aq-q" id="aqQ"></h3>
+        <div id="aqO"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="processo">
+  <div class="wrap">
+    <div class="intro">
+      <h2 class="disp">Como trabalhamos</h2>
+      <p>Um caminho simples, com você acompanhando cada etapa.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="lbl">Primeiro</span><h3 class="disp">Conversa e medição</h3><p>Você conta o que precisa pelo WhatsApp e combinamos a visita para medir o ambiente. A visita técnica tem taxa a partir de R$ 250, descontada do valor se você fechar o pedido.</p></div>
+      <div class="step"><span class="lbl">Depois</span><h3 class="disp">Projeto</h3><p>Desenhamos o móvel com as medidas exatas, materiais e acabamentos que combinam com você.</p></div>
+      <div class="step"><span class="lbl">Na marcenaria</span><h3 class="disp">Produção</h3><p>Cada peça é fabricada sob medida, com acabamento personalizado.</p></div>
+      <div class="step"><span class="lbl">Por fim</span><h3 class="disp">Instalação</h3><p>Montamos e instalamos tudo no lugar, prontos para usar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="historia">
+  <div class="wrap">
+    <div class="intro"><h2 class="disp">Nossa história</h2><p>Uma história construída com fé, trabalho, superação e coragem.</p></div>
+    <div class="hist">
+      <div class="logo"><img src="fotos/logo-belmiro.webp" alt="Logo Belmiro Planejados" loading="lazy" width="560" height="560"><p>Nossa história é feita de trabalho, confiança e fé. Obrigado por fazer parte dela.<br><br><b>Transformando projetos em lares.</b></p></div>
+      <ol class="tl"><li><span class="n">01</span><div><h3 class="disp">Onde tudo começou</h3><p>Carlos Belmiro nasceu em Mortugaba, no interior da Bahia. Com o avô Júlio aprendeu honestidade, responsabilidade, dedicação e amor pelo trabalho.</p></div></li><li><span class="n">02</span><div><h3 class="disp">O despertar de um sonho</h3><p>Trabalhando na Madeireira Brito, ao lado do irmão André, nasceu o interesse pela área e o sonho de fabricar móveis planejados.</p></div></li><li><span class="n">03</span><div><h3 class="disp">Aprendendo o ofício</h3><p>Ao lado de Pedro e Rick, em uma das marcenarias mais reconhecidas de Mortugaba, aperfeiçoou as técnicas e ganhou experiência.</p></div></li><li><span class="n">04</span><div><h3 class="disp">Um novo desafio</h3><p>Mudou-se para São Paulo e, com trabalho, perseverança e fé em Deus, decidiu construir a própria história.</p></div></li><li><span class="n">05</span><div><h3 class="disp">O primeiro passo</h3><p>Com o apoio do amigo Rone, comprou a primeira esquadrejadeira e começou a transformar sonhos em realidade.</p></div></li><li><span class="n">06</span><div><h3 class="disp">Nasce a Belmiro Planejados</h3><p>Um espaço simples, mas cheio de sonhos, dedicação e vontade de crescer.</p></div></li><li><span class="n">07</span><div><h3 class="disp">Evolução</h3><p>Vieram os projetos em 3D, mais tecnologia e um atendimento totalmente personalizado para cada cliente.</p></div></li><li><span class="n">08</span><div><h3 class="disp">Hoje</h3><p>Cada ambiente entregue reflete o compromisso com a qualidade, o cuidado em cada detalhe e a confiança dos clientes.</p></div></li></ol>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="band" id="orcamento">
+  <div class="wrap">
+    <div class="intro"><h2 class="disp">Orçamento e visita</h2><p>Prefere contar tudo de uma vez? Preencha os detalhes e suas respostas chegam prontas no WhatsApp do Belmiro.</p></div>
+    <div class="orc">
+      <div class="side">
+        <p>Para facilitar o atendimento, envie também no WhatsApp, se possível:</p>
+        <ul><li>Fotos do ambiente atual</li><li>As medidas do ambiente</li><li>O projeto, se você já tiver</li><li>Fotos de referências ou inspirações</li></ul>
+      </div>
+      <form id="orcForm" novalidate>
+        <p hidden><label>Não preencha <input name="bot" tabindex="-1" autocomplete="off"></label></p>
+        <div class="fq"><label for="f-nome">Seu nome</label><input type="text" id="f-nome" name="nome" autocomplete="name" required></div>
+        <fieldset class="fq"><legend>Qual móvel ou ambiente deseja fazer?</legend>
+          <div class="chips" id="ambChips"></div>
+          <input type="text" name="ambiente_outro" placeholder="Outro móvel ou ambiente (opcional)" style="margin-top:12px">
+        </fieldset>
+        <fieldset class="fq"><legend>Medidas do ambiente (aproximadas)</legend>
+          <div class="med">
+            <div><input type="text" name="largura" inputmode="decimal" aria-label="Largura"><small>Largura</small></div>
+            <div><input type="text" name="altura" inputmode="decimal" aria-label="Altura"><small>Altura</small></div>
+          </div>
+        </fieldset>
+        <div class="fq"><label for="f-proj">Como gostaria que fosse o projeto?</label><textarea id="f-proj" name="projeto" placeholder="Descreva os detalhes que considera importantes"></textarea></div>
+        <div class="fq"><label for="f-cor">Cor, padrão de MDF ou acabamento</label><input type="text" id="f-cor" name="acabamento" placeholder="Ex.: branco fosco, amadeirado, laca"></div>
+        <fieldset class="fq"><legend>Deseja incluir?</legend><div class="chips" id="extChips"></div></fieldset>
+        <div class="fq two">
+          <div><label for="f-bairro">Bairro</label><input type="text" id="f-bairro" name="bairro" required></div>
+          <div><label for="f-cidade">Cidade</label><input type="text" id="f-cidade" name="cidade" value="São Paulo" required></div>
+        </div>
+        <fieldset class="fq"><legend>Visita técnica (medição)</legend>
+          <div class="chips" id="visChips"></div>
+          <small style="display:block;font-size:13px;color:var(--soft);margin-top:10px">Taxa a partir de R$ 250, descontada do valor do pedido se você fechar com a gente. O dia e o horário da visita são combinados com o Belmiro pelo WhatsApp, de acordo com a agenda dele.</small>
+        </fieldset>
+        <fieldset class="fq"><legend>O que você pode enviar no WhatsApp?</legend><div class="chips" id="envChips"></div></fieldset>
+        <button class="send" type="submit">Pedir orçamento pelo WhatsApp →</button>
+        <p class="err" id="orcErr" role="alert"></p>
+        <p class="lgpd">Usamos seus dados só para responder ao seu pedido. <a href="politica-de-privacidade.html">Política de privacidade</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contato">
+  <div class="wrap">
+    <div class="intro"><h2 class="disp">Contato</h2><p>Atendemos em São Paulo. Fale com a gente pelo WhatsApp ou visite a marcenaria.</p></div>
+    <div class="info">
+      <div><span class="lbl">WhatsApp e telefone</span><p>(11) 97075-2091</p><a class="ul" id="cta3" href="#" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a></div>
+      <div><span class="lbl">Endereço</span><p>Av. Morais Costa, 271<br>Vila Industrial, São Paulo – SP<br>03253-000</p><a class="ul" href="https://www.google.com/maps/search/?api=1&query=Av.+Morais+Costa,+271+-+Vila+Industrial,+S%C3%A3o+Paulo+-+SP,+03253-000" target="_blank" rel="noopener noreferrer">Ver no mapa</a></div>
+      <div><span class="lbl">Horário</span><p>Segunda a sexta, das 8h às 18h<br>Sábado, das 8h às 12h</p><a class="ul" href="#assistente">Agendar visita técnica</a></div>
+      <div><span class="lbl">Instagram</span><p>@belmiroplanejados.oficial</p><a class="ul" href="https://www.instagram.com/belmiroplanejados.oficial/" target="_blank" rel="noopener noreferrer">Ver trabalhos</a></div>
+    </div>
+    <div class="loja">
+      <figure><img src="fotos/fachada-800.webp" srcset="fotos/fachada-800.webp 600w, fotos/fachada.webp 1086w" sizes="(max-width:760px) 92vw, 40vw" alt="Fachada da marcenaria Belmiro Planejados na Av. Morais Costa, 271" loading="lazy" width="1086" height="1448"></figure>
+      <div>
+        <span class="lbl">Nossa marcenaria</span>
+        <h3 class="disp">Venha conhecer o nosso espaço</h3>
+        <p>É aqui, na Vila Industrial, que cada projeto sai do papel. Passe para conversar com o Belmiro e tirar suas dúvidas pessoalmente.</p>
+        <p>Av. Morais Costa, 271 · Vila Industrial, São Paulo</p>
+        <a class="ul" href="https://www.google.com/maps/search/?api=1&query=Av.+Morais+Costa,+271+-+Vila+Industrial,+S%C3%A3o+Paulo+-+SP,+03253-000" target="_blank" rel="noopener noreferrer">Como chegar</a>
+      </div>
+    </div>
+    <div class="rev">
+      <div class="qr"><img src="fotos/qr-avaliacao.png" width="180" height="180" alt="QR code para avaliar a Belmiro Planejados no Google" loading="lazy"></div>
+      <div>
+        <span class="lbl">Avaliações no Google</span>
+        <h3 class="disp">Já fez um projeto com o Belmiro?</h3>
+        <p>Conte como foi a sua experiência. Sua avaliação ajuda outras famílias a conhecerem o nosso trabalho.</p>
+        <a class="ul" id="revLink" href="https://search.google.com/local/writereview?placeid=ChIJ0_CwhWldzpQRLSCMX6-6fik" target="_blank" rel="noopener noreferrer">Deixar minha avaliação no Google</a>
+        <small>No celular, toque no link. No computador, aponte a câmera do celular para o QR code.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="frow">
+    <nav aria-label="Rodapé"><a href="#projetos">Portfólio</a><a href="#processo">Como trabalhamos</a><a href="#historia">Nossa história</a><a href="#assistente">Pedir orçamento</a><a href="#contato">Contato</a><a href="politica-de-privacidade.html">Privacidade</a></nav>
+    <nav><a href="https://www.instagram.com/belmiroplanejados.oficial/" target="_blank" rel="noopener noreferrer">Instagram</a><a id="cta4" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a></nav>
+  </div>
+  <div class="word" aria-hidden="true">Belmiro</div>
+  <div class="legal"><span>© 2026 Belmiro Planejados · Móveis sob medida · São Paulo</span><span>Av. Morais Costa, 271 – Vila Industrial</span></div>
+</footer>
+
+<form name="orcamento" data-netlify="true" netlify-honeypot="bot" hidden>
+  <input name="nome"><input name="ambiente"><input name="ambiente_outro"><input name="largura"><input name="altura"><textarea name="projeto"></textarea><input name="acabamento"><input name="extras"><input name="bairro"><input name="cidade"><input name="visita"><input name="envio"><input name="origem"><input name="bot">
+</form>
+<div class="cur" aria-hidden="true"><em>VER</em></div><div class="cur-dot" aria-hidden="true"></div>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-2-1-1 .8a4 4 0 0 1-2.2-2.2l.8-1-1-2z"/></svg>WhatsApp</a>
+
+<script>
+{
+const WA='https://wa.me/5511970752091?text='+encodeURIComponent('Olá! Vi o site da Belmiro Planejados e quero um orçamento de móveis sob medida.');
+for(const id of ['cta3','cta4','wa'])document.getElementById(id).href=WA;
+
+/* imagens: WebP em 2 tamanhos */
+const IMG=(b,alt,sz='(max-width:900px) 100vw, 50vw',ex='')=>`<img src="${b}.webp" srcset="${b}-800.webp 800w, ${b}.webp 1400w" sizes="${sz}" alt="${alt}" ${ex}>`;
+
+/* origem do lead (anúncios) */
+const QS=new URLSearchParams(location.search);
+try{const o=[QS.get('utm_source'),QS.get('utm_campaign')].filter(Boolean).join(' – ')||(QS.get('gclid')?'Google Ads':QS.get('fbclid')?'Facebook/Instagram':'');if(o)sessionStorage.setItem('origem',o)}catch(e){}
+const ORIGEM=()=>{try{return sessionStorage.getItem('origem')||''}catch(e){return''}};
+
+/* portfólio */
+const PF=[
+ ['cozinha','Cozinha planejada com torre e ilha','fotos/cozinha-hd'],
+ ['cozinha','Cozinha branca em L com torre quente','fotos/cozinha-branca'],
+ ['cozinha','Cozinha em L com torre e nicho amadeirado','fotos/cozinha-fendi'],
+ ['sala','Painel de TV com nicho e LED','fotos/sala-painel-tv-hd'],
+ ['infantil','Quarto de menina com escrivaninha','fotos/quarto-menina'],
+ ['dormitorio','Guarda-roupa verde com espelho','fotos/guarda-roupa-verde'],
+ ['sala','Painel ripado com rack suspenso','fotos/sala-painel-ripado'],
+ ['banheiro','Gabinete e nichos para banheiro','fotos/banheiro'],
+ ['infantil','Cama no mezanino e cama com gaveta baú para brinquedos','fotos/dormitorio-beliche-hd'],
+ ['sala','Rack com ripado ao lado da escada','fotos/sala-rack-ripado'],
+ ['dormitorio','Guarda-roupa com nicho de TV','fotos/guarda-roupa-tv'],
+ ['sala','Estante e painel amadeirado','fotos/sala-estante-hd']];
+const CAT={todos:'Todos',cozinha:'Cozinhas',sala:'Salas',dormitorio:'Dormitórios',infantil:'Infantil',banheiro:'Banheiros'};
+const filt=document.getElementById('filt'),pf=document.getElementById('pf');
+filt.innerHTML=Object.entries(CAT).map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k==='todos'}">${v} <sup>${k==='todos'?PF.length:PF.filter(x=>x[0]===k).length}</sup></button>`).join('');
+pf.innerHTML=PF.map(([k,t,src],i)=>`<figure class="pi" data-k="${k}"><button type="button" data-i="${i}" aria-label="Ampliar: ${t}">${IMG(src,t,'(max-width:700px) 100vw, 33vw','loading="lazy"')}</button><figcaption>${t}<span>${CAT[k]}</span></figcaption></figure>`).join('');
+const setF=k=>{filt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));pf.querySelectorAll('.pi').forEach(f=>f.hidden=!(k==='todos'||f.dataset.k===k))};
+filt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setF(b.dataset.k)});
+const lb=document.getElementById('lb'),lbI=document.getElementById('lbI'),lbT=document.getElementById('lbT');let cur=0,lastFocus=null;
+const vis=()=>[...pf.querySelectorAll('.pi:not([hidden]) button')].map(b=>+b.dataset.i);
+const show=i=>{cur=i;const[k,t,src]=PF[i];lbI.src=src+'.webp';lbI.alt=t;lbT.textContent=t+' · '+CAT[k]};
+const step=d=>{const v=vis(),j=v.indexOf(cur);show(v[(j+d+v.length)%v.length])};
+const close=()=>{lb.hidden=true;document.body.style.overflow='';lastFocus&&lastFocus.focus()};
+pf.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;lastFocus=b;show(+b.dataset.i);lb.hidden=false;document.body.style.overflow='hidden';document.getElementById('lbX').focus()});
+document.getElementById('lbX').onclick=close;document.getElementById('lbP').onclick=()=>step(-1);document.getElementById('lbN').onclick=()=>step(1);
+document.getElementById('lbC').onclick=()=>{const m={cozinha:'Cozinha',sala:'Sala',dormitorio:'Dormitório',infantil:'Dormitório infantil',banheiro:'Banheiro'}[PF[cur][0]];const cb=[...document.querySelectorAll('#ambChips input')].find(x=>x.value===m);if(cb)cb.checked=true;close()};
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+
+const chips=(id,name,arr,type)=>{document.getElementById(id).innerHTML=arr.map(v=>`<label><input type="${type}" name="${name}" value="${v}"><span>${v}</span></label>`).join('')};
+chips('ambChips','ambiente',['Casa completa','Cozinha','Sala','Dormitório','Dormitório infantil','Banheiro','Lavanderia','Closet','Área gourmet'],'checkbox');
+chips('extChips','extras',['Iluminação LED','Espelhos','Portas de vidro','Gavetas','Acessórios especiais'],'checkbox');
+chips('visChips','visita',['Quero agendar a visita técnica'],'checkbox');
+chips('envChips','envio',['Fotos do ambiente','As medidas','O projeto','Fotos de referência'],'checkbox');
+const fm=document.getElementById('orcForm'),er=document.getElementById('orcErr');
+fm.addEventListener('submit',e=>{
+ e.preventDefault();er.textContent='';
+ const d=new FormData(fm),g=k=>(d.get(k)||'').toString().trim(),all=k=>d.getAll(k).join(', ');
+ const amb=[all('ambiente'),g('ambiente_outro')].filter(Boolean).join(', ');
+ if(!g('nome')||!amb||!g('bairro')||!g('cidade')){er.textContent='Preencha seu nome, o ambiente, o bairro e a cidade.';return}
+ const med=[['L',g('largura')],['A',g('altura')]].filter(x=>x[1]).map(x=>x[0]+' '+x[1]).join(' × ');
+ const L=['Olá, Belmiro! Quero um orçamento pelo site.','','*Nome:* '+g('nome'),'*Ambiente/móvel:* '+amb];
+ if(med)L.push('*Medidas do ambiente:* '+med);
+ if(g('projeto'))L.push('*Projeto:* '+g('projeto'));
+ if(g('acabamento'))L.push('*Cor/MDF/acabamento:* '+g('acabamento'));
+ if(all('extras'))L.push('*Incluir:* '+all('extras'));
+ L.push('*Local:* '+g('bairro')+' – '+g('cidade'));
+ if(g('visita'))L.push('*Visita técnica:* quero agendar (combinar dia e horário por aqui)');
+ if(all('envio'))L.push('','Vou enviar aqui: '+all('envio')+'.');
+ const org=ORIGEM();if(org)L.push('','_Origem: '+org+'_');
+ const url='https://wa.me/5511970752091?text='+encodeURIComponent(L.join('\n'));
+ if(g('bot'))return;
+ if(location.protocol.startsWith('http')){const P=new URLSearchParams({'form-name':'orcamento',nome:g('nome'),ambiente:all('ambiente'),ambiente_outro:g('ambiente_outro'),largura:g('largura'),altura:g('altura'),projeto:g('projeto'),acabamento:g('acabamento'),extras:all('extras'),bairro:g('bairro'),cidade:g('cidade'),visita:g('visita'),envio:all('envio'),origem:org});fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:P.toString()}).catch(()=>{})}
+ const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';document.body.appendChild(a);a.click();a.remove();
+});
+
+const waB=document.getElementById('wa');
+new IntersectionObserver(es=>es.forEach(e=>waB.classList.toggle('off',e.isIntersecting)),{threshold:0}).observe(document.querySelector('footer'));
+
+/* letras do topo */
+const h1=document.querySelector('.hero h1');h1.setAttribute('aria-label','Móveis sob medida. Belmiro Planejados');
+const H1L=[...h1.querySelectorAll('i')];H1L.forEach(i=>i.setAttribute('aria-hidden','true'));
+const H1S=[[['Móveis',''],['sob',''],['medida','']],[['Belmiro',''],['Planejados','sm'],['','']]];
+const setH=(st,d0)=>{let k=0;H1L.forEach((i,n)=>{const[t,c]=H1S[st][n];i.className=c;i.innerHTML=[...t].map(ch=>`<b style="--d:${(d0+k++*0.05).toFixed(2)}s">${ch}</b>`).join('')})};
+setH(0,.35);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ h1.style.minHeight=h1.offsetHeight+'px';addEventListener('resize',()=>{h1.style.minHeight='';h1.style.minHeight=h1.offsetHeight+'px'});
+ let hs=0;setInterval(()=>{if(document.hidden)return;h1.querySelectorAll('b').forEach((b,n)=>{b.style.setProperty('--o',(n*0.025).toFixed(3)+'s');b.classList.add('out')});setTimeout(()=>{hs=1-hs;setH(hs,0)},750)},7000);
+}
+const fine=matchMedia('(pointer:fine)').matches,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(fine&&!calm){
+ const lines=[...h1.querySelectorAll('i')],hero=document.querySelector('.hero');
+ hero.addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;lines.forEach((l,i)=>{const f=(i+1)*14;l.style.transform=`translate(${-x*f}px,${-y*f*.6}px)`})});
+ hero.addEventListener('mouseleave',()=>lines.forEach(l=>l.style.transform=''));
+ /* cursor */
+ const c=document.querySelector('.cur'),d=document.querySelector('.cur-dot');let mx=-99,my=-99,cx=-99,cy=-99;
+ document.documentElement.classList.add('has-cur');
+ addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;d.style.transform=`translate(${mx}px,${my}px) translate(-50%,-50%)`},{passive:true});
+ const loop=()=>{cx+=(mx-cx)*.16;cy+=(my-cy)*.16;c.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(loop)};loop();
+ document.addEventListener('mouseover',e=>{const t=e.target;c.classList.toggle('ver',!!t.closest('.pi,.aq-ph button'));c.classList.toggle('link',!t.closest('.pi,.aq-ph button')&&!!t.closest('a,button,label,input,textarea,select'))});
+ document.addEventListener('mouseleave',()=>{c.style.opacity=0;d.style.opacity=0});document.addEventListener('mouseenter',()=>{c.style.opacity='';d.style.opacity=''});
+}
+
+
+/* carrossel do topo */
+{
+ const HS=[['fotos/cozinha-hd','Cozinha planejada'],['fotos/sala-painel-ripado','Painel ripado com rack'],['fotos/quarto-menina','Quarto infantil'],['fotos/guarda-roupa-tv','Guarda-roupa com nicho de TV'],['fotos/sala-rack-ripado','Rack com ripado'],['fotos/banheiro','Banheiro'],['fotos/cozinha-branca','Cozinha branca em L'],['fotos/sala-estante-hd','Estante e painel']];
+ const ph=document.querySelector('.hero .ph');
+ ph.innerHTML=HS.map(([src,t],i)=>`<div class="hs${i?'':' on'}">${IMG(src,t,'(max-width:900px) 100vw, 50vw',i?'loading="lazy"':'fetchpriority="high"')}</div>`).join('')+
+  `<div class="hcap"><span><b id="hN">01</b> / ${String(HS.length).padStart(2,'0')} · <span id="hT">${HS[0][1]}</span></span><span class="hnav"><button type="button" id="hP" aria-label="Foto anterior">←</button><button type="button" id="hX" aria-label="Próxima foto">→</button></span></div><div class="hbar"><i id="hB"></i></div>`;
+ const sl=[...ph.querySelectorAll('.hs')],hN=document.getElementById('hN'),hT=document.getElementById('hT'),hB=document.getElementById('hB');let hi=0,ht;
+ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const go=d=>{sl[hi].classList.remove('on');hi=(hi+d+sl.length)%sl.length;sl[hi].classList.add('on');hN.textContent=String(hi+1).padStart(2,'0');hT.textContent=HS[hi][1];run()};
+ const run=()=>{clearTimeout(ht);hB.classList.remove('run');void hB.offsetWidth;if(calm)return;hB.classList.add('run');ht=setTimeout(()=>go(1),5000)};
+ document.getElementById('hP').onclick=()=>go(-1);document.getElementById('hX').onclick=()=>go(1);
+ document.addEventListener('visibilitychange',()=>document.hidden?clearTimeout(ht):run());
+ run();
+}
+
+
+
+/* assistente de projeto */
+{
+ const AMBS=[['cozinha','Cozinha','fotos/cozinha-hd','Cozinha','cozinha planejada'],['sala','Sala','fotos/sala-painel-tv-hd','Sala','sala com painel de tv planejado'],['dormitorio','Dormitório','fotos/guarda-roupa-verde','Dormitório','dormitório planejado guarda-roupa'],['infantil','Infantil','fotos/quarto-menina','Dormitório infantil','quarto infantil planejado'],['banheiro','Banheiro','fotos/banheiro','Banheiro','banheiro planejado gabinete'],['todos','Casa completa','fotos/sala-estante-hd','Casa completa','apartamento todo planejado marcenaria']];
+ const EST=[['Amadeirado','Madeira, aconchego e LED quente','linear-gradient(135deg,#7a4a24,#c98d4f 45%,#e2b27a 60%,#8a5530)','amadeirado'],['Branco e clean','Linhas retas, claro e iluminado','linear-gradient(135deg,#f4f1ea,#ffffff 50%,#e6e1d6)','branco minimalista'],['Com cor','Verde, rosa, azul ou terracota','linear-gradient(135deg,#5f7458 0%,#5f7458 33%,#d9a7a7 33%,#d9a7a7 66%,#8d5d52 66%)','colorido'],['Ainda não sei','Quero ideias para decidir','linear-gradient(135deg,#071330,#0b1b40 50%,#d9a93f)','moderno']];
+ const PRZ=[['Até 1 mês','Tenho pressa'],['1 a 3 meses','Estou planejando'],['Só pesquisando','Quero ideias e valores']];
+ const TIP_A={cozinha:['Torre quente para forno e micro-ondas na altura dos olhos','Gavetões no lugar de portas embaixo da pia: tudo à vista','LED embaixo dos armários aéreos para iluminar a bancada'],
+  sala:['Painel com nicho iluminado esconde fios e valoriza a TV','Rack suspenso deixa o ambiente mais leve e fácil de limpar','Ripado de madeira dá textura sem pesar'],
+  dormitorio:['Portas de correr economizam espaço em quartos menores','Porta com espelho amplia o ambiente','Cabeceira com LED e nichos substitui criados-mudos'],
+  infantil:['Cama suspensa ou beliche libera espaço para brincar','Escrivaninha que acompanha a criança até a adolescência','Nichos abertos com LED para brinquedos e coleções'],
+  banheiro:['Gabinete suspenso facilita a limpeza do piso','Nichos abertos para toalhas e itens do dia a dia','Espelheira com armário dobra o espaço de guarda'],
+  todos:['Projeto único para todos os ambientes, com acabamentos que conversam entre si','Planejar tudo de uma vez otimiza materiais e prazo','O 3D mostra a casa inteira antes de fabricar']};
+ const TIP_E={'Amadeirado':['MDF amadeirado (tons de carvalho ou freijó) com LED amarelo deixa tudo aconchegante','Combine com bancada clara para equilibrar'],
+  'Branco e clean':['Branco fosco ou brilho com puxadores embutidos (perfil) deixa o visual limpo','Um detalhe amadeirado evita que fique frio'],
+  'Com cor':['Use a cor nas portas e mantenha a estrutura neutra','Verde-oliva, rosa-chá e terracota estão em alta nos planejados'],
+  'Ainda não sei':['Na visita técnica o Belmiro mostra amostras de MDF para você ver ao vivo','O projeto 3D ajuda a comparar cores antes de decidir']};
+ const A=[],L=document.getElementById('aqL'),Bk=document.getElementById('aqB'),Bar=document.getElementById('aqBar'),Q=document.getElementById('aqQ'),O=document.getElementById('aqO');
+ const step=i=>{
+  Bk.hidden=i===0;Bar.style.width=Math.min(100,(i+1)*33.4)+'%';
+  if(i===0){L.textContent='Pergunta 1 de 3';Q.textContent='Qual ambiente você quer transformar?';
+   O.innerHTML='<div class="aq-g">'+AMBS.map((a,j)=>`<button type="button" class="aq-t" data-j="${j}">${IMG(a[2],'','(max-width:900px) 50vw, 20vw','loading="lazy"')}<span>${a[1]}</span></button>`).join('')+'</div>'}
+  else if(i===1){L.textContent='Pergunta 2 de 3';Q.textContent='Qual estilo combina com você?';
+   O.innerHTML='<div class="aq-g">'+EST.map((e,j)=>`<button type="button" class="aq-t" data-j="${j}"><div class="sw" style="background:${e[2]}"></div><span>${e[0]}<small>${e[1]}</small></span></button>`).join('')+'</div>'}
+  else if(i===2){L.textContent='Pergunta 3 de 3';Q.textContent='Para quando você precisa?';
+   O.innerHTML='<div class="aq-l">'+PRZ.map((p,j)=>`<button type="button" data-j="${j}">${p[0]} <small>${p[1]}</small></button>`).join('')+'</div>'}
+  else return result();
+  O.onclick=e=>{const b=e.target.closest('[data-j]');if(!b)return;A[i]=[AMBS,EST,PRZ][i][+b.dataset.j];step(i+1)};
+ };
+ Bk.onclick=()=>{const i=A.length>=3?3:A.length;A.length=Math.max(0,i-1);step(Math.max(0,i-1))};
+ const result=()=>{
+  const [a,e,p]=A;L.textContent='Sugestão para você';
+  Q.textContent=a[1]+' · '+e[0];
+  const tips=[...TIP_A[a[0]].slice(0,2),...TIP_E[e[0]]];
+  const sim=PF.map((x,i)=>[x,i]).filter(([x])=>a[0]==='todos'||x[0]===a[0]).slice(0,3);
+  const fill=sim.length<3?PF.map((x,i)=>[x,i]).filter(([x])=>!sim.some(s=>s[0]===x)).slice(0,3-sim.length):[];
+  const q=encodeURIComponent(a[4]+' '+e[3]);
+  O.innerHTML=`<div class="aq-r"><p class="aq-sum">Prazo: <b>${p[0]}</b>. Veja o que funciona bem para o seu projeto:</p>
+   <ul class="aq-tips">${tips.map(t=>`<li>${t}</li>`).join('')}</ul>
+   <h4>Projetos parecidos do Belmiro</h4>
+   <div class="aq-ph">${[...sim,...fill].map(([x,i])=>`<button type="button" data-pi="${i}" aria-label="Ampliar: ${x[1]}">${IMG(x[2],x[1],'(max-width:900px) 33vw, 15vw','loading="lazy"')}</button>`).join('')}</div>
+   <div class="aq-act"><a class="ghost" href="https://www.google.com/search?tbm=isch&q=${q}" target="_blank" rel="noopener noreferrer">Inspirações no Google</a>
+   <a class="ghost" href="https://br.pinterest.com/search/pins/?q=${q}" target="_blank" rel="noopener noreferrer">Pinterest</a></div>
+   <p class="aq-note">Gostou de alguma inspiração? Mande a foto no WhatsApp: o Belmiro adapta qualquer ideia às medidas da sua casa.</p>
+   <h4>Pedir orçamento e agendar a visita</h4>
+   <p class="aq-note">A visita técnica tem taxa a partir de R$ 250, descontada se você fechar o pedido. O dia é combinado com o Belmiro pelo WhatsApp.</p>
+   <form class="aq-f" id="aqF" novalidate>
+    <label>Seu nome<input id="aqN" autocomplete="name"></label>
+    <label>Bairro<input id="aqBa"></label>
+    <button class="cta" type="submit">Pedir orçamento pelo WhatsApp →</button>
+    <p class="err" id="aqE" role="alert"></p>
+   </form>
+   <p class="aq-note">Quer informar medidas, extras ou outros ambientes? <a href="#orcamento" id="aqMore">Use o formulário completo</a>.</p></div>`;
+  O.onclick=ev=>{
+   const ph=ev.target.closest('[data-pi]');if(ph){lastFocus=ph;show(+ph.dataset.pi);lb.hidden=false;document.body.style.overflow='hidden';document.getElementById('lbX').focus();return}
+   if(ev.target.closest('#aqMore'))pre();};
+  const pre=()=>{
+    const cb=[...document.querySelectorAll('#ambChips input')].find(x=>x.value===a[3]);if(cb)cb.checked=true;
+    const cor=document.getElementById('f-cor');if(e[0]!=='Ainda não sei'&&!cor.value)cor.value=e[0];
+    const pj=document.getElementById('f-proj');if(!pj.value)pj.value='Prazo desejado: '+p[0]+'. Estilo: '+e[0]+'. ';
+    const v=(id,x)=>{if(x)document.getElementById(id).value=x};
+    v('f-nome',document.getElementById('aqN').value.trim());v('f-bairro',document.getElementById('aqBa').value.trim());const vc=document.querySelector('#visChips input');if(vc)vc.checked=true;
+  };
+  document.getElementById('aqF').addEventListener('submit',ev=>{
+    ev.preventDefault();const E=document.getElementById('aqE');E.textContent='';
+    if(!document.getElementById('aqN').value.trim()||!document.getElementById('aqBa').value.trim()){E.textContent='Preencha seu nome e o bairro.';return}
+    pre();fm.requestSubmit();E.textContent=er.textContent;
+  });
+ };
+ step(0);
+}
+
+const hd=document.getElementById('hd');
+const onS=()=>hd.classList.toggle('solid',scrollY>innerHeight*.75);addEventListener('scroll',onS,{passive:true});onS();
+}
+</script>
+</body>
+</html>
